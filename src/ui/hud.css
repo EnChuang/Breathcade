@@ -1,0 +1,82 @@
+.play {
+  pointer-events: none;
+}
+.play button,
+.modal {
+  pointer-events: auto;
+}
+.meter {
+  margin: 0 5cqw;
+  background: #263661;
+  height: 1cqw;
+}
+.meter div {
+  background: var(--cyan);
+  height: 100%;
+  transform-origin: left;
+}
+.cue,
+.keys,
+.judge {
+  position: absolute;
+  width: 100%;
+}
+.cue {
+  top: 39.5%;
+  text-shadow: 0 2px #030821;
+}
+.cue strong {
+  display: block;
+  font-size: 6.2cqw;
+}
+.cue small {
+  display: block;
+  margin-top: 1cqw;
+}
+.cue button {
+  position: absolute;
+  right: 2cqw;
+  top: 1cqw;
+  font-size: 3.2cqw;
+  padding: 0 1cqw;
+}
+.judge {
+  top: 55%;
+  left: 3%;
+  width: 28%;
+  background: #080d29d9;
+  padding: 1cqw;
+  border-left: 3px solid #ffb04e;
+  font: bold 5cqw monospace;
+  color: #fff7b2;
+  text-shadow: 0 2px 4px #03051b;
+}
+.judge:empty {
+  display: none;
+}
+.keys {
+  top: 94%;
+  text-shadow: 0 2px 2px #020419;
+  display: flex;
+  justify-content: space-evenly;
+  color: #42edff;
+}
+.keys b {
+  width: 29%;
+  background: #080d29cc;
+  padding: 0.5cqw 0;
+}
+.keys b:nth-child(2) {
+  color: #bf91ff;
+}
+.keys b:last-child {
+  color: #ffc05a;
+}
+.modal {
+  position: absolute;
+  inset: 0;
+  background: #05091dcc;
+}
+.modal[hidden] {
+  display: none;
+}

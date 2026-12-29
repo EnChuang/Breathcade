@@ -1,0 +1,17 @@
+{
+  "name": "breathcade",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "package": "npm run build && node package-web.mjs && powershell.exe -NoProfile -Command \"Compress-Archive -Path 'dist/*' -DestinationPath 'release/Breathcade-web.zip' -Force\"",
+    "test": "node --test tests/*.test.mjs",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0"
+  }
+}

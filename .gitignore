@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.npm-cache/
+.DS_Store
+.vscode/
+.env*
+release/
+素材/
+Breathcade_*md
+AGENTS.md
+preview-v02/*
+!preview-v02/world*.png

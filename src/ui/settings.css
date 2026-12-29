@@ -1,0 +1,43 @@
+.settings .demo {
+  height: 29cqw;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 6cqw;
+  background: #0d133522;
+}
+.settings .demo button {
+  color: #ffda8f;
+  border-color: #ef9658;
+}
+.settings article {
+  margin: 1cqw 5cqw;
+  padding: 4cqw;
+  gap: 2cqw;
+}
+.settings output {
+  float: right;
+  color: #ffe19a;
+  font: bold 4.3cqw monospace;
+}
+.settings input {
+  height: 7cqw;
+  margin: 1cqw 0;
+}
+.settings input[name='shake'] {
+  accent-color: #ffb065;
+}
+.settings small {
+  font-size: 3.4cqw;
+  margin-bottom: 1.5cqw;
+}
+.settings p {
+  font-size: 3.55cqw;
+  margin: 0;
+}
+.settings :disabled {
+  opacity: 0.5;
+}
+section.settings:not(.home, .play) {
+  background: linear-gradient(#080e2515 26%, #080e25df 45%);
+}
